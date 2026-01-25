@@ -1,0 +1,109 @@
+body {
+  background-image: url("imagem/quarto.gif");
+  background-size: 2000px;
+  background-repeat: no-repeat;
+  height: 600px;
+  text-align: center;
+}
+
+#titulo {
+  font-family: "Luckiest Guy", cursive;
+  font-size: 40px;
+  white-space: nowrap;
+  margin-left: 1%;
+  text-align: center;
+}
+
+.corpotitulo {
+  border-style: ridge;
+  background-color: rgb(246, 222, 5);
+  width: 500px;
+  height: 70px;
+
+  margin-top: -300px;
+  margin-left: -100px;
+  position: relative;
+}
+
+#locadora {
+  color: rgb(246, 222, 5);
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+  white-space: nowrap;
+  margin-left: -80%;
+  text-align: center;
+  font-weight: bolder;
+}
+
+.corpo {
+  background-color: rgba(97, 97, 97, 0.5);
+  width: 300px;
+  height: 00px;
+  padding: 370px;
+  margin: 415px;
+  margin-top: 50px;
+  text-align: center;
+}
+
+#op1 {
+  color: rgb(246, 222, 5);
+  font-weight: bolder;
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  white-space: nowrap;
+   margin-left:-300px ;
+}
+
+#inTitulo {
+
+    width:400px;
+
+
+}
+
+#op2 {
+  color: rgb(246, 222, 5);
+  font-weight: bolder;
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  white-space: nowrap;
+  margin-left:-300px ;
+
+}
+
+#inDuracao {
+
+
+}
+
+#btConverter {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  border-radius: 30px;
+  margin-left: -75px;
+  background-color: rgb(186, 186, 186);
+}
+
+
+#outTitulo {
+
+    border:300px ;
+    background-color: rgb(0, 0, 0);
+    font-size:30px;
+    font-weight: bolder;
+    color: rgb(255, 255, 255);
+
+
+
+}
+#outResposta {
+
+    border:300px ;
+    background-color: rgb(0, 0, 0);
+    font-size:30px;
+    font-weight: bolder;
+    color: rgb(255, 255, 255);
+
+
+}

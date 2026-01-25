@@ -1,37 +1,49 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Tint&family=Honk:MORF@15&family=Luckiest+Guy&display=swap" rel="stylesheet">
 
 
 
     <title>Programa Vídeo locadora</title>
-</head>
+  </head>
 
-<body>
-    <h1>Vídeo Locadora</h1>
-    <p>Calcule a Duração do Filmegg</p>
+  <body>
+    <div class="corpo">
+      <!-- colocar a posição central na tela -->
 
-    <p> Título do Filme
-        <input type="text" id="inTitulo">
-    </p>
 
-    <p> Duração em Minutos:
-        <input type="text" id="inDuracao">
-    </p>
+      <div class="corpotitulo">    
+      <h1 id="titulo">Vídeo Locadora</h1> 
+</div>
 
-    <p>
-        <input type="button" value="Converter em horas e Minutos" id="btConverter">
-    </p>
+      <p id="locadora">CALCULE A DURAÇÃO DO FILME</p>
 
-    <p id="outTitulo"></p>
-    <p id="outResposta"></p>
+      <p id="op1">
+        TÍTULO DO FILME:
+        <input type="text" id="inTitulo" />
+      </p>
 
-    <script src="script.js"></script>
+      <p id="op2">
+        DURAÇÃO EM MINUTOS:
+        <input type="text" id="inDuracao" />
+      </p>
 
-</body>
+      <p>
+        <input
+          type="button"
+          value="CLIQUE PARA CONVERTER"
+          id="btConverter"
+        />
+      </p>
 
+      <p id="outTitulo"></p>
+      <p id="outResposta"></p>
+
+      <script src="script.js"></script>
+    </div>
+  </body>
 </html>
